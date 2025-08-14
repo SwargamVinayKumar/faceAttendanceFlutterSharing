@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "694043688476",
+    "project_id": "faceappanalogics",
+    "storage_bucket": "faceappanalogics.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694043688476:android:ad79dca2947821e05c29d9",
+        "android_client_info": {
+          "package_name": "com.analogicsfacial.pvvnl"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaQFRDW2NvTHbkPBXsAdcPEZHSOiT7j3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694043688476:android:4cc57938c4e8a76d5c29d9",
+        "android_client_info": {
+          "package_name": "com.androkeep.firebasenoti1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaQFRDW2NvTHbkPBXsAdcPEZHSOiT7j3M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
